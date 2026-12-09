@@ -354,6 +354,24 @@
       "2:30 - 3:30 pm (Pickleball - rotations (intermediate))*"
     ]
   },
+  "Richelieu Vanier Community Centre December 19 to 27": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/richelieuvanier",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richelieu-vanier-community-centre",
+    "address": "300 Des Pères-Blancs Avenue Ottawa ON K1L 7L5",
+    "coordinates": {
+      "lat": "45.4438035",
+      "lon": "-75.6599939"
+    }
+  },
+  "Richelieu Vanier Community Centre December 26, 2026 to January 1, 2027": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/richelieuvanier",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richelieu-vanier-community-centre",
+    "address": "300 Des Pères-Blancs Avenue Ottawa ON K1L 7L5",
+    "coordinates": {
+      "lat": "45.4438035",
+      "lon": "-75.6599939"
+    }
+  },
   "Richelieu Vanier Community Centre September 2 to December 31 ": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/richelieuvanier",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richelieu-vanier-community-centre",
