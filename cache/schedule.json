@@ -190,6 +190,15 @@
       "1 - 2 pm (Pickleball Intermediate - adult)"
     ]
   },
+  "Minto Recreation Complex - Barrhaven December 28 to January 3": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+    "address": "3500 Cambrian Road Ottawa ON K2J 0V1",
+    "coordinates": {
+      "lat": 45.2528846,
+      "lon": -75.7313152
+    }
+  },
   "Minto Recreation Complex - Barrhaven September 8 to December 20": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
