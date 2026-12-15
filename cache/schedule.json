@@ -367,36 +367,36 @@
       "lon": "-75.9304974"
     },
     "Monday": [
-      "1:30 - 2:30 pm (Pickleball - rotations (intermediate))*",
-      "2:15 - 3:15 pm (Pickleball - rotations (recreational))*"
+      "1:30 - 2:30 pm (Pickleball - rotations (intermediate))",
+      "2:15 - 3:15 pm (Pickleball - rotations (recreational))"
     ],
     "Tuesday": [
-      "11 am - 12 pm (Pickleball - rotations (intermediate))*",
-      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))*",
-      "9 - 10 pm (Pickleball - rotations (intermediate))*"
+      "11 am - 12 pm (Pickleball - rotations (intermediate))",
+      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))",
+      "9 - 10 pm (Pickleball - rotations (intermediate))"
     ],
     "Wednesday": [
-      "1:45 - 2:45 pm (Pickleball - rotations (intermediate))*",
-      "2:15 - 3:15 pm (Pickleball - rotations (recreational))*"
+      "1:45 - 2:45 pm (Pickleball - rotations (intermediate))",
+      "2:15 - 3:15 pm (Pickleball - rotations (recreational))"
     ],
     "Thursday": [
-      "11 am - 12 pm (Pickleball - rotations (intermediate))*",
-      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))*",
-      "5 - 6 pm (Pickleball - rotations (recreational))*",
-      "6 - 7 pm (Pickleball - rotations (intermediate))*"
+      "11 am - 12 pm (Pickleball - rotations (intermediate))",
+      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))",
+      "5 - 6 pm (Pickleball - rotations (recreational))",
+      "6 - 7 pm (Pickleball - rotations (intermediate))"
     ],
     "Friday": [
-      "6:30 - 7:30 am (Pickleball - rotations (recreational))*",
-      "7 - 8 am (Pickleball - rotations (recreational))*",
-      "7:30 - 8:30 am (Pickleball - rotations (intermediate))*",
-      "8:30 - 9:30 am (Pickleball - rotations (recreational))*",
-      "9 - 10 am (Pickleball - rotations (recreational))*",
-      "9:30 - 10:30 am (Pickleball - rotations (intermediate))*",
-      "10 - 11 am (Pickleball - rotations (intermediate))*",
-      "1 - 2 pm (Pickleball - rotations (recreational))*",
-      "1:30 - 2:30 pm (Pickleball - rotations (recreational))*",
-      "2 -3 pm (Pickleball - rotations (intermediate))*",
-      "2:30 - 3:30 pm (Pickleball - rotations (intermediate))*"
+      "6:30 - 7:30 am (Pickleball - rotations (recreational))",
+      "7 - 8 am (Pickleball - rotations (recreational))",
+      "7:30 - 8:30 am (Pickleball - rotations (intermediate))",
+      "8:30 - 9:30 am (Pickleball - rotations (recreational))",
+      "9 - 10 am (Pickleball - rotations (recreational))",
+      "9:30 - 10:30 am (Pickleball - rotations (intermediate))",
+      "10 - 11 am (Pickleball - rotations (intermediate))",
+      "1 - 2 pm (Pickleball - rotations (recreational))",
+      "1:30 - 2:30 pm (Pickleball - rotations (recreational))",
+      "2 -3 pm (Pickleball - rotations (intermediate))",
+      "2:30 - 3:30 pm (Pickleball - rotations (intermediate))"
     ]
   },
   "Richelieu Vanier Community Centre December 19 to 27": {
@@ -486,6 +486,39 @@
     "Friday": [
       "12 pm - 1 pm (Pickleball - adult)",
       "1 - 2 pm (Pickleball - adult)"
+    ]
+  },
+  "Rideauview Community Centre January 4 to June 18": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/rideauviewcc",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rideauview-community-centre",
+    "address": "4310 Shoreline Drive Ottawa ON K1V 1N4",
+    "coordinates": {
+      "lat": "45.2772445",
+      "lon": "-75.6870068"
+    },
+    "Tuesday": [
+      "9:15 - 10:10 am (Pickleball – Adult)*",
+      "10:15 - 11:15 am (Pickleball – Adult)",
+      "11:15 am - 12:15 pm (Pickleball – Adult)",
+      "12:15 - 1:15 pm (Pickleball – Adult)",
+      "1:15 - 2:15 pm (Pickleball – Adult)"
+    ],
+    "Wednesday": [
+      "9:15 - 10:10 am (Pickleball – Adult)*",
+      "10:15 - 11:15 am (Pickleball – Adult)",
+      "11:15 am - 12:15 pm (Pickleball – Adult)",
+      "12:15 - 1:15 pm (Pickleball – Adult)"
+    ],
+    "Thursday": [
+      "9:15 - 10:10 am (Pickleball – Adult)*",
+      "10:15 - 11:15 am (Pickleball – Adult)",
+      "11:15 am - 12:15 pm (Pickleball – Adult)",
+      "12:15 - 1:15 pm (Pickleball – Adult)",
+      "1:15 - 2:15 pm (Pickleball – Adult)"
+    ],
+    "Friday": [
+      "12 pm - 1 pm (Pickleball – Adult)",
+      "1 - 2 pm (Pickleball – Adult)"
     ]
   },
   "Routhier Community Centre October 13 to December 23": {
