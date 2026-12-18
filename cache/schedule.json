@@ -29,6 +29,24 @@
       "9:30 - 11:30 am (Pickleball – Adult)*"
     ]
   },
+  "François Dupuis Recreation Centre December 19 to 25  ": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/francoisdupuis",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre",
+    "address": "2263 Portobello Boulevard Ottawa ON K4A 0X3",
+    "coordinates": {
+      "lat": "45.4544879",
+      "lon": "-75.4633271"
+    }
+  },
+  "François Dupuis Recreation Centre December 26 to January 3": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/francoisdupuis",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre",
+    "address": "2263 Portobello Boulevard Ottawa ON K4A 0X3",
+    "coordinates": {
+      "lat": "45.4544879",
+      "lon": "-75.4633271"
+    }
+  },
   "François Dupuis Recreation Centre September 8 to December 18": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/francoisdupuis",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre",
@@ -348,7 +366,7 @@
       "lon": "-75.9304974"
     }
   },
-  "Richcraft Recreation Complex – Kanata December 28, 2026 to January 3, 2027": {
+  "Richcraft Recreation Complex – Kanata December 28 to January 3": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/richcraftkanata",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "address": "4101 Innovation Drive Ottawa ON K2K 0J3",
