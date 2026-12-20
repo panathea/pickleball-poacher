@@ -47,64 +47,6 @@
       "lon": "-75.4633271"
     }
   },
-  "François Dupuis Recreation Centre September 8 to December 18": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/francoisdupuis",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre",
-    "address": "2263 Portobello Boulevard Ottawa ON K4A 0X3",
-    "coordinates": {
-      "lat": "45.4544879",
-      "lon": "-75.4633271"
-    },
-    "Monday": [
-      "7:10 - 8:10 am (Pickleball Intermediate 50+)",
-      "8:20 - 9:20 am (Pickleball Intermediate 50+)",
-      "9:30 - 10:30 am (Pickleball Intermediate 50+)",
-      "10:40 - 11:40 am (Pickleball 50+)",
-      "11:50 - 12:50 pm (Pickleball 50+)",
-      "1 - 2 pm (Pickleball 50+)",
-      "2:10 - 3:10 pm (Pickleball 50+)",
-      "5:40 - 6:40 pm (Pickleball 16+)",
-      "6:50 - 7:50 pm (Pickleball 16+)",
-      "8 - 9 pm (Pickleball - Intermediate 16+)"
-    ],
-    "Tuesday": [
-      "7:10 - 8:10 am (Pickleball 50+)",
-      "8:20 - 9:20 am (Pickleball 50+)",
-      "10:40 - 11:40 am (Pickleball 50+)",
-      "11:50 am - 12:50 pm (Pickleball Intermediate 50+)",
-      "1 - 2 pm (Pickleball Intermediate 50+)",
-      "2:10 - 3:10 pm (Pickleball Intermediate 50+)"
-    ],
-    "Wednesday": [
-      "7:10 - 8:10 am (Pickleball Intermediate 50+)",
-      "8:20 - 9:20 am (Pickleball Intermediate 50+)",
-      "9:30 - 10:30 am (Pickleball Intermediate 50+)",
-      "10:40 - 11:40 am (Pickleball 50+)",
-      "11:50 - 12:50 pm (Pickleball 50+)",
-      "1 - 2 pm (Pickleball 50+)",
-      "2:10 - 3:10 pm (Pickleball 50+)"
-    ],
-    "Thursday": [
-      "7:10 - 8:10 am (Pickleball Intermediate 50+)",
-      "8:20 - 9:20 am (Pickleball Intermediate 50+)",
-      "9:30 - 10:30 am (Pickleball Intermediate 50+)",
-      "10:40 - 11:40 am (Pickleball 50+)",
-      "11:50 - 12:50 pm (Pickleball 50+)",
-      "1 - 2 pm (Pickleball 50+)"
-    ],
-    "Friday": [
-      "7:10 - 8:10 am (Pickleball 50+)",
-      "8:20 - 9:20 am (Pickleball 50+)",
-      "9:30 - 10:30 am (Pickleball 50+)",
-      "10:40 - 11:40 am (Pickleball 50+)",
-      "11:50 am - 12:50 pm (Pickleball Intermediate 50+)",
-      "1 - 2 pm (Pickleball Intermediate 50+)",
-      "2:10 - 3:10 pm (Pickleball Intermediate 50+)"
-    ],
-    "Sunday": [
-      "2 - 3 pm (Pickleball - Parent with Child (ages 15 and under))"
-    ]
-  },
   "Heron Road Community Centre September 8 to December 31": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/heronCC",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/heron-road-community-centre",
@@ -470,39 +412,6 @@
       "6:30 - 7:30 pm (Pickleball 18+ - recreational play)",
       "7:30 - 8:30 pm (Pickleball 18+ - recreational play)",
       "8:30 - 9:30 pm (Pickleball 18+ - recreational play)"
-    ]
-  },
-  "Rideauview Community Centre September 8 to December 18": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/rideauviewcc",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rideauview-community-centre",
-    "address": "4310 Shoreline Drive Ottawa ON K1V 1N4",
-    "coordinates": {
-      "lat": "45.2772445",
-      "lon": "-75.6870068"
-    },
-    "Tuesday": [
-      "9:15 - 10:15 am (Pickleball - adult)",
-      "10:15 - 11:15 am (Pickleball - adult)",
-      "11:15 am - 12:15 pm (Pickleball - adult)",
-      "12:15 - 1:15 pm (Pickleball - adult)",
-      "1:15 - 2:15 pm (Pickleball - adult)"
-    ],
-    "Wednesday": [
-      "9:15 - 10:15 am (Pickleball - adult)",
-      "10:15 - 11:15 am (Pickleball - adult)",
-      "11:15 am - 12:15 pm (Pickleball - adult)",
-      "12:15 - 1:15 pm (Pickleball - adult)"
-    ],
-    "Thursday": [
-      "9:15 - 10:15 am (Pickleball - adult)",
-      "10:15 - 11:15 am (Pickleball - adult)",
-      "11:15 am - 12:15 pm (Pickleball - adult)",
-      "12:15 - 1:15 pm (Pickleball - adult)",
-      "1:15 - 2:15 pm (Pickleball - adult)"
-    ],
-    "Friday": [
-      "12 pm - 1 pm (Pickleball - adult)",
-      "1 - 2 pm (Pickleball - adult)"
     ]
   },
   "Rideauview Community Centre January 4 to June 18": {
