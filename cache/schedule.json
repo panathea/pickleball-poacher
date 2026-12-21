@@ -1,5 +1,5 @@
 {
-  "Diane Deans Greenboro Community Centre January 4 to May 31": {
+  "Diane Deans Greenboro Community Centre starting January 4": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/greenborocommunitycentre",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/diane-deans-greenboro-community-centre",
     "address": "363 Lorry Greenberg Drive Ottawa ON K1T 3P8",
@@ -103,7 +103,7 @@
       "9:05 - 10:05 am (Pickleball 18+)"
     ]
   },
-  "Hintonburg Community Centre September 8, 2026 to June 27, 2027": {
+  "Hintonburg Community Centre September 8 to December 23": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/hintonburgcc",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/hintonburg-community-centre",
     "address": "1064 Wellington Street West Ottawa ON K1Y 2Y3",
@@ -126,6 +126,34 @@
     "Friday": [
       "10 - 11 am (Pickleball)",
       "11 am - 12 pm (Pickleball)"
+    ]
+  },
+  "Hintonburg Community Centre January 4 to June 27": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/hintonburgcc",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/hintonburg-community-centre",
+    "address": "1064 Wellington Street West Ottawa ON K1Y 2Y3",
+    "coordinates": {
+      "lat": 45.4037799,
+      "lon": -75.7243081
+    },
+    "Monday": [
+      "10 - 11 am (Pickleball)*",
+      "11 am - 12 pm (Pickleball)*",
+      "12 pm - 1 pm (Pickleball)",
+      "1 - 2 pm (Pickleball)",
+      "2 - 3 pm (Pickleball)"
+    ],
+    "Tuesday": [
+      "10 - 11 am (Pickleball)",
+      "11 am - 12 pm (Pickleball)",
+      "12 pm - 1 pm (Pickleball)",
+      "1 - 2 pm (Pickleball)",
+      "2 - 3 pm (Pickleball)"
+    ],
+    "Friday": [
+      "9:30 - 10:30 am (Pickleball)*",
+      "10:30 - 11:30 am (Pickleball)*",
+      "11:30 am - 12:30 pm (Pickleball)*"
     ]
   },
   "Hunt Club-Riverside Park Community Centre December 19 to December 25 ": {
@@ -165,6 +193,25 @@
     "Thursday": [
       "12 pm - 1 pm (Pickleball Intermediate - adult)",
       "1 - 2 pm (Pickleball Intermediate - adult)"
+    ]
+  },
+  "Hunt Club-Riverside Park Community Centre January 4 to March 31": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/huntclubCC",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/hunt-club-riverside-park-community-centre",
+    "address": "3320 Paul Anka Drive Ottawa ON K1V 0J9",
+    "coordinates": {
+      "lat": "45.3520615",
+      "lon": "-75.6727440"
+    },
+    "Monday": [
+      "12 pm - 1 pm (Pickleball Rotations – Adult)*"
+    ],
+    "Tuesday": [
+      "11:30 am - 12:30 pm (Pickleball Rotations – Adult)"
+    ],
+    "Thursday": [
+      "12 pm - 1 pm (Pickleball Intermediate Rotations – Adult)",
+      "1 - 2 pm (Pickleball Intermediate Rotations – Adult)"
     ]
   },
   "Minto Recreation Complex - Barrhaven December 28 to January 3": {
@@ -212,6 +259,45 @@
       "11:45 am - 12:45 pm (Pickleball)",
       "12:50 - 1:50 pm (Pickleball)",
       "1:55 - 2:55 pm (Pickleball)"
+    ]
+  },
+  "Minto Recreation Complex - Barrhaven January 4 to March 14": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+    "address": "3500 Cambrian Road Ottawa ON K2J 0V1",
+    "coordinates": {
+      "lat": 45.2528846,
+      "lon": -75.7313152
+    },
+    "Monday": [
+      "11:45 am - 12:45 pm (Pickleball – Adult)",
+      "12:50 - 1:50 pm (Pickleball – Adult)",
+      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "3 - 4 pm (Pickleball – Adult)"
+    ],
+    "Tuesday": [
+      "11:45 am - 12:45 pm (Pickleball – Adult)",
+      "12:50 - 1:50 pm (Pickleball – Adult)",
+      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "3 - 4 pm (Pickleball – Adult)"
+    ],
+    "Wednesday": [
+      "11:45 am - 12:45 pm (Pickleball – Adult)",
+      "12:50 - 1:50 pm (Pickleball – Adult)",
+      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "3 - 4 pm (Pickleball – Adult)"
+    ],
+    "Thursday": [
+      "11:45 am - 12:45 pm (Pickleball – Adult)",
+      "12:50 - 1:50 pm (Pickleball – Adult)",
+      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "3 - 4 pm (Pickleball – Adult)"
+    ],
+    "Friday": [
+      "11:45 am - 12:45 pm (Pickleball – Adult)",
+      "12:50 - 1:50 pm (Pickleball – Adult)",
+      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "3 - 4 pm (Pickleball – Adult)*"
     ]
   },
   "Nepean Sportsplex December 28 to January 3": {
@@ -297,6 +383,30 @@
       "11 am - 12 pm (Pickleball)",
       "12 pm - 1 pm (Pickleball)",
       "1 - 2 pm (Pickleball)"
+    ]
+  },
+  "Overbrook Community Centre January 2 to March 26": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/overbrookcc",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/overbrook-community-centre",
+    "address": "33 Quill Street Ottawa ON K1K 4E7",
+    "coordinates": {
+      "lat": "45.4254727",
+      "lon": "-75.6568470"
+    },
+    "Monday": [
+      "9 - 2 pm (Pickleball – Adult)*"
+    ],
+    "Tuesday": [
+      "9 - 2 pm (Pickleball – Adult)*"
+    ],
+    "Wednesday": [
+      "9 - 2 pm (Pickleball – Adult)*"
+    ],
+    "Thursday": [
+      "9 - 2 pm (Pickleball – Adult)*"
+    ],
+    "Friday": [
+      "9 - 2 pm (Pickleball – Adult)*"
     ]
   },
   "Richcraft Recreation Complex – Kanata December 21 to 27": {
@@ -466,6 +576,24 @@
     "Saturday": [
       "9:15 - 10:15 am (Pickleball - adult)",
       "10:15 - 11:15 am (Pickleball - adult)"
+    ]
+  },
+  "Routhier Community Centre January 2 to March 26": {
+    "link": "https://reservation.frontdesksuite.ca/rcfs/routhiercc",
+    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/routhier-community-centre",
+    "address": "172 Guigues Avenue Ottawa ON K1N 5H9",
+    "coordinates": {
+      "lat": 45.4320568,
+      "lon": -75.6916059
+    },
+    "Tuesday": [
+      "9:30 - 11:30 am (Pickleball – Adult)*"
+    ],
+    "Thursday": [
+      "9:30 - 11:30 am (Pickleball – Adult)*"
+    ],
+    "Saturday": [
+      "9 - 11 am (Pickleball – Adult)*"
     ]
   },
   "South Fallingbrook Community Centre December 21 to 26": {
