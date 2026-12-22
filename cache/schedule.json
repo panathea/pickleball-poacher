@@ -214,7 +214,7 @@
       "1 - 2 pm (Pickleball Intermediate Rotations – Adult)"
     ]
   },
-  "Minto Recreation Complex - Barrhaven December 28 to January 3": {
+  "Minto Recreation Complex – Barrhaven December 28 to January 3": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
     "address": "3500 Cambrian Road Ottawa ON K2J 0V1",
@@ -223,7 +223,7 @@
       "lon": -75.7313152
     }
   },
-  "Minto Recreation Complex - Barrhaven September 8 to December 20": {
+  "Minto Recreation Complex – Barrhaven January 4 to March 14": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
     "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
     "address": "3500 Cambrian Road Ottawa ON K2J 0V1",
@@ -232,71 +232,33 @@
       "lon": -75.7313152
     },
     "Monday": [
-      "11:45 am - 12:45 pm (Pickleball)",
-      "12:50 - 1:50 pm (Pickleball)",
-      "1:55 - 2:55 pm (Pickleball)",
-      "3 - 4 pm (Pickleball)"
+      "11:45 am - 12:45 pm (Pickleball – Adult)*",
+      "12:50 - 1:50 pm (Pickleball – Adult)*",
+      "1:55 - 2:55 pm (Pickleball – Adult)*",
+      "3 - 4 pm (Pickleball – Adult)*"
     ],
     "Tuesday": [
-      "11:45 am - 12:45 pm (Pickleball)",
-      "12:50 - 1:50 pm (Pickleball)",
-      "1:55 - 2:55 pm (Pickleball)",
-      "3 - 4 pm (Pickleball)"
+      "11:45 am - 12:45 pm (Pickleball – Adult)*",
+      "12:50 - 1:50 pm (Pickleball – Adult)*",
+      "1:55 - 2:55 pm (Pickleball – Adult)*",
+      "3 - 4 pm (Pickleball – Adult)*"
     ],
     "Wednesday": [
-      "11:45 am - 12:45 pm (Pickleball)",
-      "12:50 - 1:50 pm (Pickleball)",
-      "1:55 - 2:55 pm (Pickleball)",
-      "3 - 4 pm (Pickleball)"
+      "11:45 am - 12:45 pm (Pickleball – Adult)*",
+      "12:50 - 1:50 pm (Pickleball – Adult)*",
+      "1:55 - 2:55 pm (Pickleball – Adult)*",
+      "3 - 4 pm (Pickleball – Adult)*"
     ],
     "Thursday": [
-      "11:45 am - 12:45 pm (Pickleball)",
-      "12:50 - 1:50 pm (Pickleball)",
-      "1:55 - 2:55 pm (Pickleball)",
-      "3 - 4 pm (Pickleball)"
+      "11:45 am - 12:45 pm (Pickleball – Adult)*",
+      "12:50 - 1:50 pm (Pickleball – Adult)*",
+      "1:55 - 2:55 pm (Pickleball – Adult)*",
+      "3 - 4 pm (Pickleball – Adult)*"
     ],
     "Friday": [
-      "11:45 am - 12:45 pm (Pickleball)",
-      "12:50 - 1:50 pm (Pickleball)",
-      "1:55 - 2:55 pm (Pickleball)"
-    ]
-  },
-  "Minto Recreation Complex - Barrhaven January 4 to March 14": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/mintobarrhaven",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
-    "address": "3500 Cambrian Road Ottawa ON K2J 0V1",
-    "coordinates": {
-      "lat": 45.2528846,
-      "lon": -75.7313152
-    },
-    "Monday": [
-      "11:45 am - 12:45 pm (Pickleball – Adult)",
-      "12:50 - 1:50 pm (Pickleball – Adult)",
-      "1:55 - 2:55 pm (Pickleball – Adult)",
-      "3 - 4 pm (Pickleball – Adult)"
-    ],
-    "Tuesday": [
-      "11:45 am - 12:45 pm (Pickleball – Adult)",
-      "12:50 - 1:50 pm (Pickleball – Adult)",
-      "1:55 - 2:55 pm (Pickleball – Adult)",
-      "3 - 4 pm (Pickleball – Adult)"
-    ],
-    "Wednesday": [
-      "11:45 am - 12:45 pm (Pickleball – Adult)",
-      "12:50 - 1:50 pm (Pickleball – Adult)",
-      "1:55 - 2:55 pm (Pickleball – Adult)",
-      "3 - 4 pm (Pickleball – Adult)"
-    ],
-    "Thursday": [
-      "11:45 am - 12:45 pm (Pickleball – Adult)",
-      "12:50 - 1:50 pm (Pickleball – Adult)",
-      "1:55 - 2:55 pm (Pickleball – Adult)",
-      "3 - 4 pm (Pickleball – Adult)"
-    ],
-    "Friday": [
-      "11:45 am - 12:45 pm (Pickleball – Adult)",
-      "12:50 - 1:50 pm (Pickleball – Adult)",
-      "1:55 - 2:55 pm (Pickleball – Adult)",
+      "11:45 am - 12:45 pm (Pickleball – Adult)*",
+      "12:50 - 1:50 pm (Pickleball – Adult)*",
+      "1:55 - 2:55 pm (Pickleball – Adult)*",
       "3 - 4 pm (Pickleball – Adult)*"
     ]
   },
@@ -308,38 +270,6 @@
       "lat": "45.3271242",
       "lon": "-75.7452920"
     }
-  },
-  "Nepean Sportsplex August 31 to December 20": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/nepeansportsplex/",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-sportsplex",
-    "address": "1701 Woodroffe Avenue Ottawa ON K2G 1W2",
-    "coordinates": {
-      "lat": "45.3271242",
-      "lon": "-75.7452920"
-    },
-    "Monday": [
-      "10:30 - 11:30 am (Pickleball)",
-      "11:30 am - 12:30 pm (Pickleball)",
-      "12:30 - 1:30 pm (Pickleball)",
-      "1:30 - 2:30 pm (Pickleball)",
-      "2:30 - 3:30 pm (Pickleball)",
-      "3:30 - 4:30 pm (Pickleball)"
-    ],
-    "Wednesday": [
-      "10:30 - 11:30 am (Pickleball)",
-      "11:30 am - 12:30 pm (Pickleball)",
-      "12:30 - 1:30 pm (Pickleball)",
-      "1:30 - 2:30 pm (Pickleball)"
-    ],
-    "Friday": [
-      "10:30 - 11:30 am (Pickleball)",
-      "11:30 am - 12:30 pm (Pickleball)",
-      "12:30 - 1:30 pm (Pickleball)",
-      "1:30 - 2:30 pm (Pickleball)",
-      "2:30 - 3:30 pm (Pickleball)",
-      "3:30 - 4:30 pm (Pickleball)",
-      "4:30 - 5:30 pm (Pickleball)"
-    ]
   },
   "Overbrook Community Centre November 5 to December 22": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/overbrookcc",
@@ -426,47 +356,6 @@
       "lat": "45.3404271",
       "lon": "-75.9304974"
     }
-  },
-  "Richcraft Recreation Complex – Kanata September 15 to December 20": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/richcraftkanata",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
-    "address": "4101 Innovation Drive Ottawa ON K2K 0J3",
-    "coordinates": {
-      "lat": "45.3404271",
-      "lon": "-75.9304974"
-    },
-    "Monday": [
-      "1:30 - 2:30 pm (Pickleball - rotations (intermediate))",
-      "2:15 - 3:15 pm (Pickleball - rotations (recreational))"
-    ],
-    "Tuesday": [
-      "11 am - 12 pm (Pickleball - rotations (intermediate))",
-      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))",
-      "9 - 10 pm (Pickleball - rotations (intermediate))"
-    ],
-    "Wednesday": [
-      "1:45 - 2:45 pm (Pickleball - rotations (intermediate))",
-      "2:15 - 3:15 pm (Pickleball - rotations (recreational))"
-    ],
-    "Thursday": [
-      "11 am - 12 pm (Pickleball - rotations (intermediate))",
-      "11:30 am - 12:30 pm (Pickleball - rotations (recreational))",
-      "5 - 6 pm (Pickleball - rotations (recreational))",
-      "6 - 7 pm (Pickleball - rotations (intermediate))"
-    ],
-    "Friday": [
-      "6:30 - 7:30 am (Pickleball - rotations (recreational))",
-      "7 - 8 am (Pickleball - rotations (recreational))",
-      "7:30 - 8:30 am (Pickleball - rotations (intermediate))",
-      "8:30 - 9:30 am (Pickleball - rotations (recreational))",
-      "9 - 10 am (Pickleball - rotations (recreational))",
-      "9:30 - 10:30 am (Pickleball - rotations (intermediate))",
-      "10 - 11 am (Pickleball - rotations (intermediate))",
-      "1 - 2 pm (Pickleball - rotations (recreational))",
-      "1:30 - 2:30 pm (Pickleball - rotations (recreational))",
-      "2 -3 pm (Pickleball - rotations (intermediate))",
-      "2:30 - 3:30 pm (Pickleball - rotations (intermediate))"
-    ]
   },
   "Richelieu Vanier Community Centre December 19 to 27": {
     "link": "https://reservation.frontdesksuite.ca/rcfs/richelieuvanier",
@@ -613,29 +502,5 @@
       "lat": 45.4715999,
       "lon": -75.4623601
     }
-  },
-  "South Fallingbrook Community Centre September 12 to December 20": {
-    "link": "https://reservation.frontdesksuite.ca/rcfs/southfallingbrook",
-    "home": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/south-fallingbrook-community-centre",
-    "address": "998 Valin Street Ottawa ON K4A 4B5",
-    "coordinates": {
-      "lat": 45.4715999,
-      "lon": -75.4623601
-    },
-    "Thursday": [
-      "6 - 7 pm (Pickleball - adult)",
-      "7 - 8 pm (Pickleball - adult)",
-      "8:15 - 9:15 pm (Pickleball - adult)"
-    ],
-    "Saturday": [
-      "4:30 - 5:30 pm (Pickleball - adult)",
-      "5:30 - 6:30 pm (Pickleball - adult)"
-    ],
-    "Sunday": [
-      "2 - 3 pm (Pickleball - adult)",
-      "3 - 4 pm (Pickleball - adult)",
-      "4 - 5 pm (Pickleball - adult)",
-      "5 - 6 pm (Pickleball - adult)"
-    ]
   }
 }
